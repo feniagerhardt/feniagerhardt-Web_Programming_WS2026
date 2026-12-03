@@ -1,0 +1,42 @@
+
+:root {
+    --hover-color:#a4e4ff;
+    --button-color:#e292e9;
+    --button-width: 200px;
+}
+.button {
+    background: var(--button-color);
+    color: white;
+    padding: 0.7rem 1.2rem;
+    border-radius: 4px;
+    width: var(--button-width);
+}
+.button:hover {
+    background: var(--hover-color);
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+.bounce-button {
+  background: gray;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 2rem; /* Gives room at the top so it doesn't bounce off-screen */
+  animation: bounce 1s infinite;
+}
+
+.box {
+  width: 300px;              /* How wide the box is */
+  margin: 50px auto;         /* 'auto' centers the box horizontally */
+  padding: 20px;             /* Space INSIDE the box around your button/text */
+  border: 2px solid #ccc;    /* A visible border around the box */
+  border-radius: 10px;       /* Rounded corners */
+  background-color: #f9f9f9; /* Box background color */
+  text-align: center;        /* Centers everything inside the box */
+}
