@@ -40,3 +40,27 @@
   background-color: #f9f9f9; /* Box background color */
   text-align: center;        /* Centers everything inside the box */
 }
+
+.overall{
+background-color: #8ed1e2;
+}
+
+.footer_box{
+    width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 2px solid #e292e9;
+    border-radius: 5px;
+    background-color: #d4d3fd
+    text-align: left;
+}
+
+.gif-box {
+    text-align: center;
+    width: 300px;    
+    margin: 50px auto;       
+    padding: 20px;          
+    border: 2px solid #ccc;    
+    border-radius: 10px;      
+    background-color: #f9f9f9; 
+}
